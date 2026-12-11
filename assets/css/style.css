@@ -834,7 +834,45 @@ th {
 }
 
 /* Media queries */
+@media (max-width: 1023px) {
+  .terminal-window__body {
+    padding: 36px 36px 28px;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .experience,
+  .education {
+    grid-template-columns: minmax(140px, 0.28fr) minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .skills-list__row {
+    grid-template-columns: minmax(150px, 0.28fr) minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 799px) {
+  table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .dotfile-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .code-wrap {
+    max-height: 60vh;
+  }
+
+  .hero__actions .button {
+    flex: 1 1 auto;
+  }
+
   .nav.container,
   .container {
     width: calc(100% - 40px);
@@ -898,8 +936,8 @@ th {
   }
 
   .status-bar {
-    padding-right: 8px;
-    padding-left: 8px;
+    padding-right: max(8px, env(safe-area-inset-right));
+    padding-left: max(8px, env(safe-area-inset-left));
   }
 
   .status-bar__inner {
