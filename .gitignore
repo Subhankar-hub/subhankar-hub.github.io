@@ -1,5 +1,6 @@
-# Build is committed so GitHub Pages can serve dist/
-# (regenerate with: bash scripts/build.sh)
+# Build output. GitHub Actions regenerates it on every deploy
+# (locally: bash scripts/build.sh)
+dist/
 
 # OS
 .DS_Store
